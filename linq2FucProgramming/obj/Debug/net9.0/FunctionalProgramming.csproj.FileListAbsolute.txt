@@ -1,0 +1,15 @@
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\bin\Debug\net9.0\FunctionalProgramming.exe
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\bin\Debug\net9.0\FunctionalProgramming.deps.json
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\bin\Debug\net9.0\FunctionalProgramming.runtimeconfig.json
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\bin\Debug\net9.0\FunctionalProgramming.dll
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\bin\Debug\net9.0\FunctionalProgramming.pdb
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.AssemblyInfoInputs.cache
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.AssemblyInfo.cs
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.csproj.CoreCompileInputs.cache
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.sourcelink.json
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.dll
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\refint\FunctionalProgramming.dll
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.pdb
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\FunctionalProgramming.genruntimeconfig.cache
+D:\Programming\Git0CloneTest\cloneprojectsRev\LINQ\Linq\linq2FucProgramming\obj\Debug\net9.0\ref\FunctionalProgramming.dll

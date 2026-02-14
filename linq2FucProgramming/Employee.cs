@@ -7,15 +7,15 @@ namespace FunctionalProgramming
         public Employee() { }
         public int Id { get; set; }
 
-        public string FirstName { get; set; }
+        public required string FirstName { get; set; }
 
-        public string LastName { get; set; }
+        public required string LastName { get; set; }
 
         public DateTime HireDate { get; set; }
 
-        public string Gender { get; set; }
+        public required string Gender { get; set; }
 
-        public string Department { get; set; }
+        public required string Department { get; set; }
          
         public bool HasHealthInsurance { get; set; }
 
