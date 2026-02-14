@@ -1,14 +1,18 @@
 {
   "version": 2,
-<<<<<<< HEAD
-  "dgSpecHash": "D5Je786oUP0=",
+  "dgSpecHash": "FI5ZDNuqgB4=",
   "success": true,
-  "projectFilePath": "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj",
-=======
-  "dgSpecHash": "/SHH1FUhm3M=",
-  "success": true,
-  "projectFilePath": "D:\\Programming\\linq\\GenerateOPLinq\\GenerateOPLinq.csproj",
->>>>>>> a9f84d35722d74028dd2238fca2f8029592ca3ed
+  "projectFilePath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj",
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "message": "Problem reading the cache file D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
+      "projectPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj",
+      "targetGraphs": []
+    }
+  ]
 }

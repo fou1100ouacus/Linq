@@ -33,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Programming\\linq\\DefaultIfEmpty\\DefaultIfEmpty.csproj",
+      "projectUniqueName": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\DefaultIfEmpty\\DefaultIfEmpty.csproj",
       "projectName": "DefaultIfEmpty",
-      "projectPath": "D:\\Programming\\linq\\DefaultIfEmpty\\DefaultIfEmpty.csproj",
+      "projectPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\DefaultIfEmpty\\DefaultIfEmpty.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "D:\\Programming\\linq\\DefaultIfEmpty\\obj\\",
+      "outputPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\DefaultIfEmpty\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\windows 11\\s\\New folder\\NuGetPackages"
@@ -58,8 +58,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj": {
-              "projectPath": "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj"
+            "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj": {
+              "projectPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj"
             }
           }
         }
@@ -95,7 +95,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Programming\\linq\\RangeOperation\\RangeOperation.csproj": {}
+    "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\RangeOperation\\RangeOperation.csproj": {}
   },
   "projects": {
-    "D:\\Programming\\linq\\RangeOperation\\RangeOperation.csproj": {
+    "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\RangeOperation\\RangeOperation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Programming\\linq\\RangeOperation\\RangeOperation.csproj",
+        "projectUniqueName": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\RangeOperation\\RangeOperation.csproj",
         "projectName": "RangeOperation",
-        "projectPath": "D:\\Programming\\linq\\RangeOperation\\RangeOperation.csproj",
+        "projectPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\RangeOperation\\RangeOperation.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "D:\\Programming\\linq\\RangeOperation\\obj\\",
+        "outputPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\RangeOperation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\windows 11\\s\\New folder\\NuGetPackages"
@@ -65,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

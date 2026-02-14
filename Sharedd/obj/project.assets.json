@@ -1,38 +1,11 @@
 {
   "version": 3,
   "targets": {
-<<<<<<< HEAD
     "net9.0": {}
   },
   "libraries": {},
   "projectFileDependencyGroups": {
     "net9.0": []
-=======
-    "net9.0": {
-      "Sharedd/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v9.0",
-        "compile": {
-          "bin/placeholder/Sharedd.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Sharedd.dll": {}
-        }
-      }
-    }
-  },
-  "libraries": {
-    "Sharedd/1.0.0": {
-      "type": "project",
-      "path": "../Sharedd/Sharedd.csproj",
-      "msbuildProject": "../Sharedd/Sharedd.csproj"
-    }
-  },
-  "projectFileDependencyGroups": {
-    "net9.0": [
-      "Sharedd >= 1.0.0"
-    ]
->>>>>>> a9f84d35722d74028dd2238fca2f8029592ca3ed
   },
   "packageFolders": {
     "C:\\Users\\HP\\.nuget\\packages\\": {},
@@ -41,19 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-<<<<<<< HEAD
-      "projectUniqueName": "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj",
+      "projectUniqueName": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj",
       "projectName": "Sharedd",
-      "projectPath": "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj",
+      "projectPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\Sharedd.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "D:\\Programming\\linq\\Sharedd\\obj\\",
-=======
-      "projectUniqueName": "D:\\Programming\\linq\\GenerateOPLinq\\GenerateOPLinq.csproj",
-      "projectName": "GenerateOPLinq",
-      "projectPath": "D:\\Programming\\linq\\GenerateOPLinq\\GenerateOPLinq.csproj",
-      "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "D:\\Programming\\linq\\GenerateOPLinq\\obj\\",
->>>>>>> a9f84d35722d74028dd2238fca2f8029592ca3ed
+      "outputPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\windows 11\\s\\New folder\\NuGetPackages"
@@ -73,15 +38,7 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-<<<<<<< HEAD
           "projectReferences": {}
-=======
-          "projectReferences": {
-            "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj": {
-              "projectPath": "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj"
-            }
-          }
->>>>>>> a9f84d35722d74028dd2238fca2f8029592ca3ed
         }
       },
       "warningProperties": {
@@ -115,8 +72,16 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Problem reading the cache file D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\Sharedd\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0."
+    }
+  ]
 }

@@ -1,30 +1,11 @@
 {
   "version": 3,
   "targets": {
-    "net9.0": {
-      "Sharedd/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v9.0",
-        "compile": {
-          "bin/placeholder/Sharedd.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Sharedd.dll": {}
-        }
-      }
-    }
+    "net9.0": {}
   },
-  "libraries": {
-    "Sharedd/1.0.0": {
-      "type": "project",
-      "path": "../Sharedd/Sharedd.csproj",
-      "msbuildProject": "../Sharedd/Sharedd.csproj"
-    }
-  },
+  "libraries": {},
   "projectFileDependencyGroups": {
-    "net9.0": [
-      "Sharedd >= 1.0.0"
-    ]
+    "net9.0": []
   },
   "packageFolders": {
     "C:\\Users\\HP\\.nuget\\packages\\": {},
@@ -33,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Programming\\linq\\GenerateOPLinq\\GenerateOPLinq.csproj",
+      "projectUniqueName": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\GenerateOPLinq.csproj",
       "projectName": "GenerateOPLinq",
-      "projectPath": "D:\\Programming\\linq\\GenerateOPLinq\\GenerateOPLinq.csproj",
+      "projectPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\GenerateOPLinq.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "D:\\Programming\\linq\\GenerateOPLinq\\obj\\",
+      "outputPath": "D:\\Programming\\Git0CloneTest\\cloneprojectsRev\\LINQ\\Linq\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\windows 11\\s\\New folder\\NuGetPackages"
@@ -57,11 +38,7 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {
-            "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj": {
-              "projectPath": "D:\\Programming\\linq\\Sharedd\\Sharedd.csproj"
-            }
-          }
+          "projectReferences": {}
         }
       },
       "warningProperties": {
@@ -95,7 +72,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
